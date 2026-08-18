@@ -1,0 +1,6 @@
+{
+  "name": "Logo Quiz Challenge",
+  "description": "لعبة تخمين الشعارات التنافسية الممتعة للأصدقاء والعائلة - شعارات دول، ألعاب، سيارات، وأندية رياضية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
